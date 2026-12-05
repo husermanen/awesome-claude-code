@@ -21,9 +21,9 @@ ai-os/
 
 | Tool | Reads | How to wire it up |
 |---|---|---|
-| Claude Code | `CLAUDE.md` in the project root | Copy `tools/CLAUDE.md` to the root. It imports `AGENTS.md`. |
+| Claude Code | `CLAUDE.md` in the project root | Copy `tools/CLAUDE.md` to the root as `CLAUDE.md`, and copy `AGENTS.md` beside it. It imports `@AGENTS.md`. |
 | Codex / ChatGPT coding | `AGENTS.md` in the repo | Native. Put `AGENTS.md` in the repo root. |
-| Gemini CLI | `GEMINI.md` in the project root | Copy `tools/GEMINI.md` to the root. It imports `AGENTS.md`. |
+| Gemini CLI | `GEMINI.md` in the project root | Copy `tools/GEMINI.md` to the root as `GEMINI.md`, and copy `AGENTS.md` beside it. It imports `@AGENTS.md`. |
 | Google Antigravity | Rules / agent instructions | Paste `tools/antigravity-rules.md` into its global rules. Antigravity may also read `AGENTS.md` in the workspace; check its settings. |
 | ChatGPT (chat app) | Custom instructions and Projects | Paste the two blocks in `tools/chatgpt-custom-instructions.md`. Free-text fields have a character limit, so they are short by design. |
 | Claude.ai / Gemini app | Project knowledge or Gems | Upload `AGENTS.md` and `memory/*.md` as project files. |

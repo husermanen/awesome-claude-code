@@ -1,8 +1,8 @@
 # Gemini adapter
 
-Copy this file to the project root as `GEMINI.md`. Gemini CLI loads it as context. The shared rules are in `AGENTS.md`.
+Copy this file to the project root as `GEMINI.md`, and copy `AGENTS.md` into the same folder. Imports resolve relative to the file that contains them, so `AGENTS.md` must sit beside `GEMINI.md`. Edit the shared rules in `ai-os/AGENTS.md` and recopy.
 
-@../AGENTS.md
+@AGENTS.md
 
 ## Gemini-specific notes
 - Prefer Gemini for long documents and Google Workspace sources. Cite the file or link for every claim taken from them.

@@ -35,8 +35,8 @@ done
 
 # Adapters must import the shared rules, not fork them.
 for adapter in tools/CLAUDE.md tools/GEMINI.md; do
-  if [[ -f "$ROOT/$adapter" ]] && ! grep -q '@../AGENTS.md' "$ROOT/$adapter"; then
-    echo "DRIFT RISK: $adapter does not import ../AGENTS.md"
+  if [[ -f "$ROOT/$adapter" ]] && ! grep -q '^@AGENTS.md$' "$ROOT/$adapter"; then
+    echo "DRIFT RISK: $adapter does not import AGENTS.md"
     status=1
   fi
 done
