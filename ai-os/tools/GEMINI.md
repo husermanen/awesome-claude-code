@@ -1,9 +1,13 @@
 # Gemini adapter
 
-Copy this file to the project root as `GEMINI.md`, and copy `AGENTS.md` into the same folder. Imports resolve relative to the file that contains them, so `AGENTS.md` must sit beside `GEMINI.md`. Edit the shared rules in `ai-os/AGENTS.md` and recopy.
+Setup for each project:
+1. Copy the whole `ai-os/` folder into the project root, so it sits at `<project>/ai-os/`.
+2. Copy this file to the project root as `GEMINI.md`.
 
-@AGENTS.md
+The import below resolves relative to the project root. Edit the shared rules in `ai-os/AGENTS.md` in the source folder, then recopy the folder.
+
+@ai-os/AGENTS.md
 
 ## Gemini-specific notes
 - Prefer Gemini for long documents and Google Workspace sources. Cite the file or link for every claim taken from them.
-- If Gemini CLI doesn't load `@` imports in your version, paste the contents of `AGENTS.md` below this line instead, and keep the two copies in sync with `scripts/check.sh`.
+- If your Gemini CLI version doesn't load `@` imports, paste the contents of `ai-os/AGENTS.md` below this line instead. Pasted text is not checked by `scripts/check.sh`, so recopy it after every change.

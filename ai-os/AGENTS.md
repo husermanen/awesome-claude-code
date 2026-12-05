@@ -1,6 +1,6 @@
 # AGENTS.md: canonical instructions for all AIs
 
-This file is the source of truth. Claude, Codex, Gemini and Antigravity all read it through their adapter files in `tools/`.
+This file is the source of truth. Paths below are relative to the `ai-os/` folder. Each project holds a copy of the whole `ai-os/` folder plus root-level adapters: Claude Code and Gemini CLI import `ai-os/AGENTS.md`; Codex and Antigravity are told to read it. Setup is in `README.md`.
 
 ## 1. Who I am and how I want to work
 - Full profile: `memory/profile.md`. Read it at the start of any substantial task.
