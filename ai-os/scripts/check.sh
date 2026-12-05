@@ -27,6 +27,7 @@ required=(
   tools/antigravity-rules.md
   tools/chatgpt-custom-instructions.md
   logs/handoff-template.md
+  logs/.gitignore
 )
 
 for f in "${required[@]}"; do
