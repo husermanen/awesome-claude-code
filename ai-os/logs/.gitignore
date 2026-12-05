@@ -1,0 +1,4 @@
+# Handoff notes stay local. Keep the template and this file tracked.
+*
+!.gitignore
+!handoff-template.md

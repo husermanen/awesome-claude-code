@@ -80,6 +80,10 @@ $RECYCLE.BIN/
 
 # Logs
 logs/
+# AI OS: handoff notes stay local; keep the tracked template
+!ai-os/logs/
+ai-os/logs/*
+!ai-os/logs/handoff-template.md
 *.log
 npm-debug.log*
 yarn-debug.log*
