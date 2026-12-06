@@ -5,7 +5,6 @@ Fill this in. Keep it under one page. Delete anything you don't want shared with
 ## Basics
 - Tone of address: <!-- e.g. formal or casual. Don't enter a name, email or contact details here -->
 - Role and main work: <!-- fill in -->
-- Role and main work: <!-- fill in -->
 - Time zone and working hours: <!-- fill in -->
 - Languages: <!-- fill in -->
 
